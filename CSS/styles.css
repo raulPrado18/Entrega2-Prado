@@ -1,0 +1,44 @@
+.cabeza {
+  height: 100vh;
+  background-image: url(https://i.pinimg.com/736x/83/cf/20/83cf20075e1b1c3969be5c5c37f58159.jpg);
+  background-repeat: no-repeat;
+  background-size: 79em 41em;
+}
+
+header{
+  padding-top: 60px;
+}
+
+.precio {
+  font-size: 1.2rem;
+  color: #d17c00;
+}
+
+.navbar-brand {
+  font-size: 1.3rem;
+}
+
+.btn-warning {
+  background-color: #f4a261;
+  border: none;
+}
+.btn-warning:hover {
+  background-color: #e76f51;
+  color: #fff;
+}
+
+footer {
+  font-size: 0.9rem;
+}
+
+.row{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+}
+.col-md-4{
+  width: 100%;
+}
+.mapa{
+  border-radius: 10px;
+  box-shadow: 0 0 10px 0 rgb(163, 163, 163);
+}
